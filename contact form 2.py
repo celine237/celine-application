@@ -16,7 +16,6 @@ if not os.path.exists(file_name):
     ws.append(["Name", "Email", "Subject", "Message"])
     wb.save(file_name)
 
-
 def send_message():
     name = name_entry.get()
     email = email_entry.get()
